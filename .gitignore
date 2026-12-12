@@ -1,0 +1,40 @@
+# 1. Bảo mật & Cấu hình cá nhân (Bắt buộc bỏ qua)
+.env
+.env.*
+claude_desktop_config.json
+
+# 2. Môi trường ảo Python
+.venv/
+venv/
+env/
+.venv-macos/
+guide/
+data/
+
+# 3. Cache Python & Jupyter Notebook
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# 4. Cache Gradio & Logs
+.gradio/
+*.log
+
+# 5. Dữ liệu lớn & Vector Database (ChromaDB, CSV, Parquet, Model)
+# Bỏ comment dòng data/ bên dưới nếu muốn bỏ qua toàn bộ thư mục data
+data/
+# Hoặc chỉ bỏ qua các file dữ liệu nặng / vector store:
+# *.csv
+# *.parquet
+# *.sqlite3
+# *.bin
+# *.joblib
+# *.pkl
+
+# 6. Hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+docs\DEPLOY.md

@@ -1,0 +1,51 @@
+prompt_id,prompt,semantic_1,semantic_2,semantic_3,semantic_4,semantic_5,semantic_rerank_bm25_1,semantic_rerank_bm25_2,semantic_rerank_bm25_3,semantic_rerank_bm25_4,semantic_rerank_bm25_5,bm25_1,bm25_2,bm25_3,bm25_4,bm25_5
+1,"Tóm tắt nội dung một cuốn sách về chiến tranh, tập trung vào tình đồng đội giữa những người lính nơi chiến trường khốc liệt.",1,1,1,1,0,1,1,1,1,1,1,0,1,0,1
+2,"Viết đoạn miêu tả một cuốn tiểu thuyết chiến tranh, nhấn mạnh vào cuộc sống và tâm lý của những người dân ở vùng hậu phương.",1,1,1,1,1,1,1,1,1,1,0,1,1,0,0
+3,"Tóm tắt cốt truyện một tác phẩm về chiến tranh, kể về hành trình trở về nhà đầy gian nan của một người lính sau khi hòa bình lập lại.",1,1,1,1,0,1,1,1,1,1,1,1,1,0,1
+4,"Viết đoạn miêu tả nội dung cuốn sách chiến tranh, tập trung vào những tổn thương tâm lý của thế hệ trẻ sau khi bước ra khỏi cuộc chiến.",1,1,1,1,1,1,1,1,1,1,0,0,0,1,0
+5,"Tóm tắt nội dung một cuốn sách về người già, làm nổi bật hành trình tìm lại niềm vui cuộc sống thông qua một sở thích mới ở tuổi xế chiều.",0,1,1,1,1,1,1,0,1,1,1,0,0,1,1
+6,"Viết đoạn miêu tả cuốn tiểu thuyết về người già, tập trung vào tình bạn già ấm áp giữa hai người hàng xóm có tính cách đối lập.",1,1,1,1,1,1,1,1,1,1,0,1,1,1,1
+7,"Tóm tắt cốt truyện cuốn sách về người già, kể về một cụ ông quyết định thực hiện chuyến du lịch xuyên việt để hoàn thành tâm nguyện cuối đời.",1,1,0,1,1,1,1,0,0,1,1,1,0,0,1
+8,"Viết đoạn miêu tả nội dung một cuốn hồi ký của người già, đúc kết những bài học xương máu và triết lý sống sâu sắc cho thế hệ mai sau.",1,1,1,1,1,1,1,1,1,1,0,0,0,1,0
+9,"Tóm tắt cốt truyện cuốn sách về một cô bé đi lạc vào rừng, nơi cô bé phải học cách dựng lều, tìm thức ăn và sinh tồn một mình.",1,1,1,1,1,1,1,1,1,1,0,1,0,1,1
+10,"Viết đoạn miêu tả nội dung cuốn sách kể về một cô bé đi lạc vào rừng ma thuật, nơi mỗi cái cây và dòng suối đều biết nói.",1,1,1,1,1,1,1,1,1,1,1,0,1,0,1
+11,"Tóm tắt nội dung cuốn sách về một cô bé đi lạc vào rừng, thông qua chuyến đi để tìm lại sự dũng cảm và thấu hiểu tình cảm gia đình.",1,1,1,1,1,1,1,0,1,1,1,0,0,0,1
+12,"Viết đoạn miêu tả cốt truyện cuốn sách trinh thám về cuộc tìm kiếm một cô bé đi lạc vào khu rừng rậm đầy bí ẩn của dân làng.",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+13,"Tóm tắt nội dung một cuốn sách về chủ đề gia đình, kể về sự thấu hiểu và hàn gắn tình cảm giữa hai bố con sau nhiều năm xa cách.",1,1,1,1,1,1,1,1,1,1,0,0,1,0
+14,"Viết đoạn miêu tả một cuốn tiểu thuyết tình yêu lãng mạn, lấy bối cảnh tại một thị trấn nhỏ ven biển thơ mộng vào mùa hè.",1,1,1,1,1,1,1,1,1,1,1,1,0,0,1
+15,"Tóm tắt cốt truyện một cuốn sách khoa học viễn tưởng, kể về hành trình khám phá một hành tinh mới có sự sống ngoài vũ trụ của loài người.",1,1,1,1,1,1,1,1,1,1,0,1,1,0,0
+16,"Viết đoạn miêu tả nội dung cuốn sách tâm lý học, giải mã các cung bậc cảm xúc của con người và cách vượt qua nỗi sợ hãi.",1,1,1,1,1,1,1,1,1,1,0,0,1,0,1
+17,"Tóm tắt nội dung một cuốn sách kỹ năng sống, hướng dẫn giới trẻ cách quản lý tài chính cá nhân và đầu tư thông minh từ sớm.",1,1,1,1,1,1,1,1,1,1,0,1,1,1,0
+18,"Viết đoạn miêu tả một cuốn sách kinh doanh, phân tích sự thành bại của các tập đoàn lớn và bài học cho người khởi nghiệp.",1,1,1,1,1,1,1,1,1,1,0,0,0,0,0
+19,"Tóm tắt cốt truyện cuốn tiểu thuyết trinh thám, kể về một thám tử tư tài ba âm thầm điều tra vụ mất tích bí ẩn của một tỷ phú.",1,1,1,1,1,1,1,1,1,1,1,1,0,1,1
+20,"Viết đoạn miêu tả nội dung cuốn sách về chủ đề học đường, khắc họa những áp lực thi cử và tình bạn trong sáng tuổi học trò.",1,1,1,1,1,1,1,1,1,1,0,1,1,1,0
+21,"Tóm tắt nội dung một cuốn sách lịch sử, tái hiện lại sự thịnh trị và suy vong của một triều đại phong kiến oai hùng.",1,1,1,1,1,1,1,1,1,1,1,1,1,1,0
+22,"Viết đoạn miêu tả một cuốn sách tiểu sử, kể về cuộc đời đầy thăng trầm và những cống hiến vĩ đại của một nhà khoa học thiên tài.",1,0,1,1,0,1,1,1,1,0,0,0,1,1,0
+23,"Tóm tắt cốt truyện một cuốn sách kinh dị, xoay quanh những hiện tượng siêu nhiên kỳ bí xảy ra trong một ngôi nhà cổ bỏ hoang.",1,1,1,1,1,1,1,1,1,1,1,1,0,0,1
+24,"Viết đoạn miêu tả nội dung cuốn sách về nghệ thuật sống tối giản, hướng dẫn cách dọn dẹp nhà cửa và thanh lọc tâm trí.",1,1,1,1,1,1,1,1,1,1,0,1,0,0,0
+1,"Tóm tắt nội dung một cuốn sách tản văn, tập hợp những bài viết ngắn nhẹ nhàng về ẩm thực và văn hóa đường phố.",1,0,1,1,1,1,1,1,1,1,0,0,0,0,0
+2,"Viết đoạn miêu tả một cuốn tiểu thuyết cổ trang, kể về cuộc tranh giành quyền lực chốn cung đình đầy mưu mô và kịch tính.",0,0,0,1,1,0,0,1,1,0,0,0,0,0,0
+3,"Tóm tắt cốt truyện một cuốn sách phiêu lưu, kể về nhóm bạn trẻ đi tìm kho báu bị chôn giấu trên một hòn đảo hoang.",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+4,"Viết đoạn miêu tả nội dung cuốn sách về chủ đề bảo vệ môi trường, kể về hành trình cứu lấy một loài động vật quý hiếm khỏi tuyệt chủng.",1,1,0,0,1,1,1,1,0,0,0,1,0,0,0
+5,"Tóm tắt nội dung một cuốn sách truyền cảm hứng, kể về một vận động viên khuyết tật vượt qua nghịch cảnh để giành huy chương vàng.",0,0,1,0,1,0,0,1,1,1,0,1,1,1,0
+6,"Viết đoạn miêu tả một cuốn tiểu thuyết về giới luật sư, phơi bày những góc khuất trong các vụ án và cuộc chiến bảo vệ công lý.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+7,"Tóm tắt cốt truyện một cuốn sách về tình bạn giữa một cậu bé và một chú chó trung thành ở vùng quê nghèo.",0,1,1,0,0,1,1,1,0,0,0,0,0,0,0
+8,"Viết đoạn miêu tả nội dung cuốn sách y học phổ thông, giải thích cơ chế hoạt động của não bộ và cách cải thiện trí nhớ.",1,1,1,1,1,1,1,1,1,1,0,0,1,1,0
+9,"Tóm tắt nội dung một cuốn sách triết học nhập môn, giải thích các tư tưởng lớn của nhân loại một cách đơn giản, dễ hiểu.",1,1,1,1,1,1,1,1,1,1,0,1,0,1,0
+10,"Viết đoạn miêu tả một cuốn tiểu thuyết võ hiệp, kể về một thiếu niên mồ côi tầm sư học đạo để trả thù cho gia đình.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+11,"Tóm tắt cốt truyện một cuốn sách về thế giới ẩm thực, kể về hành trình trở thành đầu bếp ba sao Michelin của một cô gái trẻ.",1,1,1,1,1,1,1,1,1,1,1,1,1,1,0
+12,"Viết đoạn miêu tả nội dung cuốn sách về chủ đề du ký, ghi lại những trải nghiệm văn hóa độc đáo tại các quốc gia Nam Mỹ.",1,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+13,"Tóm tắt nội dung một cuốn sách về công nghệ trí tuệ nhân tạo, phân tích những cơ hội và thách thức của AI đối với tương lai loài người.",1,1,1,1,1,1,1,1,1,1,1,0,1,0,0
+14,"Viết đoạn miêu tả một cuốn tiểu thuyết hiện thực huyền ảo, kể về một thị trấn nhỏ nơi thời gian đột ngột ngừng trôi.",1,1,1,0,1,0,0,0,0,1,0,0,0,0,1
+15,"Tóm tắt cốt truyện một cuốn sách về đề tài thể thao, khắc họa những giọt mồ hôi và nước mắt của một đội bóng chày rách nát.",0,0,0,0,0,0,0,0,0,0,1,1,1,1,1
+16,"Viết đoạn miêu tả nội dung cuốn sách nuôi dạy con, chia sẻ các phương pháp giáo dục sớm giúp trẻ phát triển tư duy toàn diện.",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+17,"Tóm tắt nội dung một cuốn sách về kiến trúc, giới thiệu các công trình vĩ đại làm thay đổi bộ mặt của các đô thị lớn.",1,0,0,1,1,1,0,0,1,1,0,0,0,0,0
+18,"Viết đoạn miêu tả một cuốn tiểu thuyết về ngành y, ca ngợi sự hy sinh thầm lặng của các bác sĩ nơi phòng cấp cứu.",1,1,1,1,1,1,1,1,1,1,1,1,1,1,0
+19,"Tóm tắt cốt truyện một cuốn sách kỳ ảo về cuộc chiến giữa các phù thủy nhằm bảo vệ viên đá quyền năng.",1,1,1,1,1,1,0,1,1,1,1,1,1,1,1
+20,"Viết đoạn miêu tả nội dung cuốn sách về chủ đề thiền định, hướng dẫn các bài tập thở giúp giảm căng thẳng trong cuộc sống hiện đại.",1,1,1,0,1,1,1,1,1,1,0,0,0,1,0
+21,"Tóm tắt nội dung một cuốn tiểu thuyết tâm lý xã hội, phản ánh những mâu thuẫn thế hệ trong một gia đình đa tầng.",1,1,1,1,0,1,1,1,0,1,1,1,1,0,1
+22,"Viết đoạn miêu tả một cuốn sách về thiên văn học, giải thích nguồn gốc của các chòm sao và sự hình thành của vũ trụ.",1,1,0,1,1,1,1,0,1,1,1,0,0,0,0
+23,"Tóm tắt cốt truyện một cuốn sách về một lập trình viên thiên tài vô tình phát hiện ra một lỗ hổng bảo mật đe dọa toàn cầu.",1,0,0,1,1,0,1,0,0,0,1,1,0,1,0
+24,"Viết đoạn miêu tả nội dung cuốn sách về nghệ thuật giao tiếp, chia sẻ các bí quyết thu phục lòng người và xây dựng mối quan hệ.",1,0,1,0,0,1,0,1,0,1,0,1,0,0,1
+25,"Tóm tắt nội dung một cuốn tiểu thuyết lấy đề tài hoàng gia, kể về cuộc đời đầy gánh nặng trách nhiệm của một vị hoàng tử trẻ.",1,1,1,1,0,1,1,1,1,1,1,1,1,1,1
+26,"Viết đoạn miêu tả một cuốn sách về âm nhạc, phác họa lại lịch sử phát triển và sức ảnh hưởng của dòng nhạc Jazz trên thế giới.",1,1,0,0,0,1,0,1,0,1,1,1,1,0,0
